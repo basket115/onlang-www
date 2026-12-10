@@ -414,6 +414,14 @@ section[id]{scroll-margin-top:80px;}
 .ref-logo-ganz{width:100%;height:100%;object-fit:contain;}
 .ref-shot .ico{width:40px;height:40px;color:var(--faint);}
 .ref-weitere{opacity:.8;}
+/* 10.12.2026: 4 Referenzen im 3er-Raster -> „Weitere Vereine folgen“ als schmale Zeile über die ganze Breite. */
+.ref-grid .ref-weitere{grid-column:1/-1;display:flex;align-items:center;}
+.ref-grid .ref-weitere .ref-shot{aspect-ratio:auto;width:72px;height:72px;flex:0 0 72px;background:none;}
+.ref-grid .ref-weitere .ref-body{padding:16px 20px 16px 0;}
+.ref-grid .ref-weitere .ref-name{margin:0;}
+/* 10.12.2026: Karte „ONLANG Live & Highlights“ über die ganze Breite (12 + 1 Karten im 4er-Raster). */
+.loes-card-breit{grid-column:1/-1;}
+.loes-plus{display:inline-block;margin-left:6px;vertical-align:middle;font-size:11px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--primary);padding:3px 9px;border-radius:var(--round);}
 /* Knöpfe „App ansehen“ / „Website ansehen“: mindestens 44 px hoch, damit sie am Handy gut antippbar sind. */
 .ref-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
 .ref-links .btn{flex:1 1 auto;justify-content:center;min-height:44px;padding:10px 14px;white-space:nowrap;}
@@ -635,15 +643,16 @@ section[id]{scroll-margin-top:80px;}
       <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-globe"></use></svg></div><div class="loes-name"><span data-i18n="web_stat_website">Website</span></div><div class="loes-desc" data-i18n="web_loes_website_desc">Ihre moderne Vereinswebsite – oder die Ergänzung zu Ihrer bestehenden Website.</div></div>
       <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-smartphone"></use></svg></div><div class="loes-name"><span data-i18n="web_hero_stat_app">Vereins-App</span></div><div class="loes-desc" data-i18n="web_loes_app_desc">Die eigene Vereins-App für Mitglieder, Eltern, Spieler und Fans.</div></div>
       <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-edit"></use></svg></div><div class="loes-name">ONLANG <span data-i18n="web_loes_studio_name">Studio</span></div><div class="loes-desc" data-i18n="web_loes_studio_desc">Die zentrale Plattform für Beiträge, Entwürfe und geplante Veröffentlichungen.</div></div>
-      <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-video"></use></svg></div><div class="loes-name"><span data-i18n="web_loes_tv_name">Vereins-TV</span></div><div class="loes-desc" data-i18n="web_loes_tv_desc">Videos und Spielaufnahmen Ihres Vereins in einem eigenen Kanal.</div></div>
+      <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-video"></use></svg></div><div class="loes-name"><span data-i18n="web_loes_tv_name">Vereins-TV</span></div><div class="loes-desc" data-i18n="web_loes_tv_desc">Videos, Spielaufnahmen und Highlights Ihres Vereins in einem eigenen Kanal.</div></div>
       <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-bell"></use></svg></div><div class="loes-name"><span data-i18n="web_loes_push_name">Push-Mitteilungen</span> <span class="loes-soon" data-i18n="web_badge_in_kuerze">in Kürze</span></div><div class="loes-desc" data-i18n="web_loes_push_desc">Wichtige Informationen direkt auf das Smartphone Ihrer Mitglieder.</div></div>
       <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-calendar"></use></svg></div><div class="loes-name"><span data-i18n="web_loes_veranstaltungen_name">Veranstaltungen</span></div><div class="loes-desc" data-i18n="web_loes_veranstaltungen_desc">Termine und Veranstaltungen als Beitrag ankündigen – in App und auf der Website.</div></div>
       <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-image"></use></svg></div><div class="loes-name"><span data-i18n="web_loes_grafik_name">Grafikgenerator</span></div><div class="loes-desc" data-i18n="web_loes_grafik_desc">Ergebnisse, Termine und Tabellen in Sekunden als Grafik für Social Media. Banner für Veranstaltungen (in Kürze).</div></div>
       <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-users"></use></svg></div><div class="loes-name"><span data-i18n="web_loes_sponsoren_name">Sponsoren</span></div><div class="loes-desc" data-i18n="web_loes_sponsoren_desc">Digitale Sichtbarkeit für Ihre Sponsoren auf Website und App.</div></div>
       <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-cpu"></use></svg></div><div class="loes-name"><span data-i18n="web_loes_ki_name">KI-Spielberichte</span></div><div class="loes-desc" data-i18n="web_loes_ki_desc">Spielberichte entstehen automatisch aus dem Spielbogen.</div></div>
       <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-megaphone"></use></svg></div><div class="loes-name"><span data-i18n="web_loes_social_name">Social Media</span></div><div class="loes-desc" data-i18n="web_loes_social_desc">Beiträge per Knopfdruck auf Facebook und Instagram veröffentlichen.</div></div>
-      <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-mail"></use></svg></div><div class="loes-name"><span data-i18n="web_loes_newsletter_name">Newsletter</span> <span class="loes-soon" data-i18n="web_badge_in_kuerze">in Kürze</span></div><div class="loes-desc" data-i18n="web_loes_newsletter_desc">Vereinsnachrichten automatisch als Newsletter.</div></div>
+      <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-mail"></use></svg></div><div class="loes-name"><span data-i18n="web_loes_newsletter_name">Newsletter</span></div><div class="loes-desc" data-i18n="web_loes_newsletter_desc">Vereinsnachrichten als Newsletter: zum Drucken und Teilen, Versand per E-Mail folgt.</div></div>
       <div class="loes-card"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-newspaper"></use></svg></div><div class="loes-name"><span data-i18n="web_loes_presse_name">Presse &amp; Vereinszeitung</span></div><div class="loes-desc" data-i18n="web_loes_presse_desc">Aus Ihren Inhalten entstehen Pressetexte und Publikationen.</div></div>
+      <div class="loes-card loes-card-breit"><div class="loes-ico"><svg class="ico" aria-hidden="true"><use href="#i-play"></use></svg></div><div class="loes-name"><span data-i18n="web_loes_live_name">ONLANG Live &amp; Highlights</span> <span class="loes-plus">PRO+</span></div><div class="loes-desc" data-i18n="web_loes_live_desc">Spiele mit dem Handy live übertragen – mit Spielstand. Highlights entstehen automatisch.</div></div>
     </div>
   </div>
 </section>
@@ -667,7 +676,7 @@ section[id]{scroll-margin-top:80px;}
         <div class="flow-chan"><svg class="ico" aria-hidden="true"><use href="#i-video"></use></svg> <span data-i18n="web_loes_tv_name">Vereins-TV</span></div>
         <div class="flow-chan"><svg class="ico" aria-hidden="true"><use href="#i-bell"></use></svg> <span data-i18n="web_flow_push">Push</span> <span class="loes-soon" data-i18n="web_badge_in_kuerze">in Kürze</span></div>
         <div class="flow-chan"><svg class="ico" aria-hidden="true"><use href="#i-megaphone"></use></svg> <span data-i18n="web_loes_social_name">Social Media</span></div>
-        <div class="flow-chan"><svg class="ico" aria-hidden="true"><use href="#i-mail"></use></svg> <span data-i18n="web_loes_newsletter_name">Newsletter</span> <span class="loes-soon" data-i18n="web_badge_in_kuerze">in Kürze</span></div>
+        <div class="flow-chan"><svg class="ico" aria-hidden="true"><use href="#i-mail"></use></svg> <span data-i18n="web_loes_newsletter_name">Newsletter</span></div>
       </div>
     </div>
     <div class="flow-claim" data-i18n="web_flow_claim">Einmal erstellen. Mehrfach nutzen.</div>
@@ -815,6 +824,15 @@ section[id]{scroll-margin-top:80px;}
           </div>
         </div>
       </div>
+      <!-- BBK-Digital-Karte: Referenz am 10.12.2026 vom Nutzer freigegeben (BBK hat der Implementierung zugestimmt, Mail an Martin 09.11.2026). -->
+      <div class="ref-card" id="refBbk">
+        <div class="ref-shot"><div class="ref-logo-box"><img class="ref-logo-ganz" src="logos/logo-bbk-digital.webp" width="260" height="260" alt="BBK-Digital"></div></div>
+        <div class="ref-body"><div class="ref-name">BBK-Digital</div><div class="ref-meta" data-i18n="web_ref_bbk_meta">Basketball · Kreis Düsseldorf/Neuss</div>
+          <div class="ref-links">
+            <a class="btn btn-ghost btn-sm" href="https://bbk-digital.onlang.de" target="_blank" rel="noopener" data-i18n="web_ref_website_ansehen">Website ansehen</a>
+          </div>
+        </div>
+      </div>
       <div class="ref-card ref-weitere">
         <div class="ref-shot"><svg class="ico" aria-hidden="true"><use href="#i-plus"></use></svg></div>
         <div class="ref-body"><div class="ref-name" data-i18n="web_ref_weitere">Weitere Vereine folgen.</div></div>
@@ -866,6 +884,7 @@ section[id]{scroll-margin-top:80px;}
           <div class="preis-feature"><span class="preis-feature-ico">✓</span><span data-i18n="web_preis_pro_f9">KI-Spielberichte aus dem Spielbogen (PDF) – bis zu 30 pro Monat</span></div>
           <div class="preis-feature"><span class="preis-feature-ico">✓</span><span data-i18n="web_preis_pro_f10">Social Media per Knopfdruck (Facebook &amp; Instagram)</span></div>
           <div class="preis-feature"><span class="preis-feature-ico">✓</span><span data-i18n="web_preis_pro_f12">Presse &amp; Vereinszeitung (Texte zum Kopieren)</span></div>
+          <div class="preis-feature"><span class="preis-feature-ico">✓</span><span data-i18n="web_preis_pro_f13">Spieltagsbericht per Knopfdruck</span></div>
         </div>
         <a class="btn btn-primary btn-block" href="https://anmeldung.onlang.de/?lang=de&amp;paket=pro" data-paket="pro" data-i18n="web_btn_kostenlos_testen">14 Tage kostenlos testen</a>
       </div>
@@ -881,11 +900,10 @@ section[id]{scroll-margin-top:80px;}
           <div class="preis-feature"><span class="preis-feature-ico">✓</span><span data-i18n="web_preis_proplus_f2">ONLANG Live für Seniorenmannschaften (Basketball und Fußball)</span></div>
           <div class="preis-feature"><span class="preis-feature-ico">✓</span><span data-i18n="web_preis_proplus_f3">Spielstand-Anzeige mit Sponsor</span></div>
           <div class="preis-feature"><span class="preis-feature-ico">✓</span><span data-i18n="web_preis_proplus_f4">Aufnahmen der Spiele</span></div>
-          <div class="preis-feature"><span class="preis-feature-ico">✓</span><span data-i18n="web_preis_proplus_f5">Highlights mit Intro und Sponsor im Abspann</span></div>
+          <div class="preis-feature"><span class="preis-feature-ico">✓</span><span data-i18n="web_preis_proplus_f5">Highlights mit Intro, Musik und Sponsor – auf Website, App und im Vereins-TV</span></div>
+          <div class="preis-feature"><span class="preis-feature-ico">✓</span><span data-i18n="web_preis_proplus_f7">Newsletter zum Drucken und Teilen (Versand per E-Mail demnächst)</span></div>
           <div class="preis-feature dim"><span class="preis-feature-ico">○</span><span data-i18n="web_preis_proplus_f6">Automatisches Veröffentlichen nach Regeln (demnächst)</span></div>
-          <div class="preis-feature dim"><span class="preis-feature-ico">○</span><span data-i18n="web_preis_proplus_f7">Newsletter (demnächst)</span></div>
           <div class="preis-feature dim"><span class="preis-feature-ico">○</span><span data-i18n="web_preis_proplus_f8">Push-Mitteilungen (demnächst)</span></div>
-          <div class="preis-feature dim"><span class="preis-feature-ico">○</span><span data-i18n="web_preis_proplus_f9">Wöchentliche Pressemitteilung (demnächst)</span></div>
         </div>
         <a class="btn btn-ghost btn-block" href="https://anmeldung.onlang.de/?lang=de&amp;paket=pro_plus" data-paket="pro_plus" data-i18n="web_btn_kostenlos_testen">14 Tage kostenlos testen</a>
       </div>
@@ -989,7 +1007,7 @@ section[id]{scroll-margin-top:80px;}
     web_loes_studio_name:'Studio',
     web_loes_studio_desc:'Die zentrale Plattform für Beiträge, Entwürfe und geplante Veröffentlichungen.',
     web_loes_newsletter_name:'Newsletter',
-    web_loes_newsletter_desc:'Vereinsnachrichten automatisch als Newsletter.',
+    web_loes_newsletter_desc:'Vereinsnachrichten als Newsletter: zum Drucken und Teilen, Versand per E-Mail folgt.',
     web_loes_veranstaltungen_name:'Veranstaltungen',
     web_loes_veranstaltungen_desc:'Termine und Veranstaltungen als Beitrag ankündigen – in App und auf der Website.',
     web_loes_sponsoren_name:'Sponsoren',
@@ -1106,11 +1124,13 @@ section[id]{scroll-margin-top:80px;}
     web_hero_feld_studio:'Studio',
     web_hero_feld_kommunikation:'Vereinskommunikation',
     web_loes_tv_name:'Vereins-TV',
-    web_loes_tv_desc:'Videos und Spielaufnahmen Ihres Vereins in einem eigenen Kanal.',
+    web_loes_tv_desc:'Videos, Spielaufnahmen und Highlights Ihres Vereins in einem eigenen Kanal.',
     web_loes_grafik_name:'Grafikgenerator',
     web_loes_grafik_desc:'Ergebnisse, Termine und Tabellen in Sekunden als Grafik für Social Media. Banner für Veranstaltungen (in Kürze).',
     web_loes_presse_name:'Presse & Vereinszeitung',
     web_loes_presse_desc:'Aus Ihren Inhalten entstehen Pressetexte und Publikationen.',
+    web_loes_live_name:'ONLANG Live & Highlights',
+    web_loes_live_desc:'Spiele mit dem Handy live übertragen – mit Spielstand. Highlights entstehen automatisch.',
     web_badge_in_kuerze:'in Kürze',
     web_flow_inhalt:'Beitrag / Ergebnis / Spielbericht',
     web_bestand_eyebrow:'Bestehende Website behalten',
@@ -1121,6 +1141,7 @@ section[id]{scroll-margin-top:80px;}
     web_fuerwen_p2:'Der Preis gilt pro Verein – nicht pro Abteilung und nicht pro Mannschaft.',
     web_ref_scorpions_meta:'Basketball · NRW',
     web_ref_darazsak_meta:'Basketball · Budapest, Ungarn',
+    web_ref_bbk_meta:'Basketball · Kreis Düsseldorf/Neuss',
     web_ref_weitere:'Weitere Vereine folgen.',
     web_ref_app_ansehen:'App ansehen',
     web_ref_website_ansehen:'Website ansehen',
@@ -1147,6 +1168,7 @@ section[id]{scroll-margin-top:80px;}
     web_preis_pro_f9:'KI-Spielberichte aus dem Spielbogen (PDF) – bis zu 30 pro Monat',
     web_preis_pro_f10:'Social Media per Knopfdruck (Facebook & Instagram)',
     web_preis_pro_f12:'Presse & Vereinszeitung (Texte zum Kopieren)',
+    web_preis_pro_f13:'Spieltagsbericht per Knopfdruck',
     web_preis_beide:'Alle Pakete: 14 Tage kostenlos testen – mit allen Funktionen von PRO+. Die Testphase endet automatisch, keine Zahlungsdaten nötig.',
     web_preis_hinweis:'Monatlich kündbar: 1 Monat zum Monatsende. Alle Preise sind Endpreise; als Kleinunternehmer nach § 19 UStG berechnen wir keine Umsatzsteuer.',
     web_gruender_title:'ONLANG Gründerangebot 2026',
@@ -1166,11 +1188,10 @@ section[id]{scroll-margin-top:80px;}
     web_preis_proplus_f2:'ONLANG Live für Seniorenmannschaften (Basketball und Fußball)',
     web_preis_proplus_f3:'Spielstand-Anzeige mit Sponsor',
     web_preis_proplus_f4:'Aufnahmen der Spiele',
-    web_preis_proplus_f5:'Highlights mit Intro und Sponsor im Abspann',
+    web_preis_proplus_f5:'Highlights mit Intro, Musik und Sponsor – auf Website, App und im Vereins-TV',
     web_preis_proplus_f6:'Automatisches Veröffentlichen nach Regeln (demnächst)',
-    web_preis_proplus_f7:'Newsletter (demnächst)',
+    web_preis_proplus_f7:'Newsletter zum Drucken und Teilen (Versand per E-Mail demnächst)',
     web_preis_proplus_f8:'Push-Mitteilungen (demnächst)',
-    web_preis_proplus_f9:'Wöchentliche Pressemitteilung (demnächst)',
     web_preis_gruender_kurz:'Gründerpreise gelten für die ersten 50 Vereine, die sich bis 31.12.2026 anmelden.',
     web_gruender_proplus:'PRO+: 49,90 € / Monat (regulär 79,90 €)',
     web_test_title:'14 Tage kostenlos testen',
@@ -1184,8 +1205,8 @@ section[id]{scroll-margin-top:80px;}
     web_markt_1_text:'Offizieller ONLANG-Marktstart mit BASIC und PRO',
     web_markt_2_datum:'November/Dezember',
     web_markt_2_text:'Die ersten Gründervereine starten',
-    web_markt_3_datum:'Zum Jahresende',
-    web_markt_3_text:'Eine geplante Überraschung 🎁',
+    web_markt_3_datum:'26.11.2026',
+    web_markt_3_text:'PRO+ mit ONLANG Live & Highlights',
     web_markt_4_datum:'31.12.2026',
     web_markt_4_text:'Ende des Gründerzeitraums',
     web_kontakt_title:'Starten Sie mit ONLANG',
@@ -1595,8 +1616,8 @@ section[id]{scroll-margin-top:80px;}
       <div class="ueber-roadmap">
         <div class="ueber-rm-titel" data-i18n="web_markt_title">Marktstart</div>
         <div class="ueber-rm-group"><div class="ueber-rm-lbl" data-i18n="web_markt_1_datum">01.11.2026</div><div class="ueber-rm-txt" data-i18n="web_markt_1_text">Offizieller ONLANG-Marktstart mit BASIC und PRO</div></div>
+        <div class="ueber-rm-group"><div class="ueber-rm-lbl" data-i18n="web_markt_3_datum">26.11.2026</div><div class="ueber-rm-txt" data-i18n="web_markt_3_text">PRO+ mit ONLANG Live &amp; Highlights</div></div>
         <div class="ueber-rm-group"><div class="ueber-rm-lbl" data-i18n="web_markt_2_datum">November/Dezember</div><div class="ueber-rm-txt" data-i18n="web_markt_2_text">Die ersten Gründervereine starten</div></div>
-        <div class="ueber-rm-group"><div class="ueber-rm-lbl" data-i18n="web_markt_3_datum">Zum Jahresende</div><div class="ueber-rm-txt" data-i18n="web_markt_3_text">Eine geplante Überraschung 🎁</div></div>
         <div class="ueber-rm-group"><div class="ueber-rm-lbl" data-i18n="web_markt_4_datum">31.12.2026</div><div class="ueber-rm-txt" data-i18n="web_markt_4_text">Ende des Gründerzeitraums</div></div>
       </div>
     </div>
